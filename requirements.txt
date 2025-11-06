@@ -1,0 +1,7 @@
+openai>=1.40
+requests>=2.32
+tqdm>=4.66
+nest_asyncio
+jupyter
+ipykernel
+
